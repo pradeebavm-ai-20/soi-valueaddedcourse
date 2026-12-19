@@ -1,3 +1,7 @@
+- [ ]
+
+<<<<<<< HEAD
+
 # ResearchPilot AI
 
 ResearchPilot AI is a student research-planning workspace. The static frontend is built with HTML, CSS, and browser JavaScript. Supabase provides email/password authentication and stores each researcher's workspace in one JSONB row protected by row-level security. Vercel hosts the public site.
@@ -25,4 +29,8 @@ The current MVP uses browser-side rules and writing templates. It does not conne
 
 ## Local development
 
-Serve this folder over HTTP, then open the local URL. ES modules do not work through `file://`. A valid Supabase configuration is needed for account sign-in and workspace sync.
+# Serve this folder over HTTP, then open the local URL. ES modules do not work through `file://`. A valid Supabase configuration is needed for account sign-in and workspace sync.
+
+# soi-valueaddedcourse
+
+> > > > > > > origin/main
